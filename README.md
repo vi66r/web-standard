@@ -1,4 +1,4 @@
-# Web standard 2.0
+# Web standard 2.0.1
 
 Use Bun 1.5.0 and Node 26.15.1. Start from a clean checkout.
 
@@ -26,3 +26,7 @@ Run bun run check for drift, frozen install, Biome, Vitest, production build and
 Use bun starter/scripts/doctor.mjs ../my-app from the kit to compare core dependencies, scripts, lockfile presence and toolchain pins. Product additions are allowed. The local doctor uses the app snapshot and checks actual runtime versions. Review intentional service differences before applying changes.
 
 Review dependency upgrades monthly and security advisories immediately. Update the manifest, lockfile, version files, baseline, CI and Docker together. Verify a generated sample and a pilot app, then release a versioned commit. Use the previous revision and lockfile for rollback. Image tags are versioned, not digest-pinned. Renovate requires separate GitHub installation.
+
+## Dependency audit
+
+CI runs Bun 1.5.0 against the full lockfile before the Docker build on pushes, pull requests and Mondays at 06:17 UTC. Any reported severity fails the check. Run `bun audit --audit-level=low` in the app directory to reproduce it. Review fixes, commit the updated lockfile and rerun the build. A weekly run can flag new advisories without any code changes.

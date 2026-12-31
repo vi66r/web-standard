@@ -16,3 +16,7 @@ Leave both variables absent for sample mode. For a disposable development projec
 ## Ship
 
 Run bun run start after building, or build the Dockerfile and map port 3000. Pass database settings at runtime. Check the page content as well as HTTP status. Replace branding and metadata before deployment. No deployment webhook or production account is configured.
+
+## Dependency audit
+
+CI runs Bun 1.5.0 against the full lockfile before the Docker build on pushes, pull requests and Mondays at 06:17 UTC. Any reported severity fails the check. Run `bun audit --audit-level=low` in the app directory to reproduce it. Review fixes, commit the updated lockfile and rerun the build. A weekly run can flag new advisories without any code changes.

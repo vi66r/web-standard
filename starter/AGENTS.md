@@ -1,4 +1,4 @@
-# Web standard 2.0.0
+# Web standard 2.0.1
 
 Use the pinned stack in scripts/baseline.json. Start from the nearest existing feature. Use the local skills for implementation, access control, household integrations and release checks. Do not select a new stack during feature work.
 
