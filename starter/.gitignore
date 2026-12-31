@@ -1,0 +1,11 @@
+node_modules
+.output
+.nitro
+.tanstack
+dist
+.env*
+!.env.example
+src/routeTree.gen.ts
+
+test-results/
+playwright-report/

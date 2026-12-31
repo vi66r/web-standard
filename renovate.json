@@ -1,0 +1,7 @@
+{
+  "extends": ["config:recommended"],
+  "schedule": ["before 6am on the first day of the month"],
+  "rangeStrategy": "pin",
+  "automerge": false,
+  "packageRules": [{"matchPackageNames":["@tanstack/**","vite","nitro","@vitejs/plugin-react"],"groupName":"Start and build tools"}]
+}

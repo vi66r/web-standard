@@ -1,0 +1,13 @@
+name: Verify generated app
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: docker run --rm -v "$PWD:/kit" -w /kit oven/bun:1.5.0 bun create.mjs /kit/example
+      - run: docker build -t web-standard-check example

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "includes": [
+      "src/**",
+      "tests/**",
+      "e2e/**",
+      "!src/routeTree.gen.ts",
+      "vite.config.ts"
+    ]
+  },
+  "formatter": { "enabled": true, "indentStyle": "space" },
+  "linter": { "enabled": true }
+}

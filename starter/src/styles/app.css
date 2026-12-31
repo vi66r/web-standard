@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body {
+  background: #faf8f1;
+  color: #203432;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+}
+a {
+  text-decoration: underline;
+}
